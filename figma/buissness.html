@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmartBiz Solutions</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #f8f9fa, #ffffff);
+      color: #333;
+    }
+
+    header {
+      background-color: #1f2937;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      color: #22c55e;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #22c55e;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 40px;
+      background: linear-gradient(90deg, #f1f5f9, #e2e8f0);
+    }
+
+    .hero-text {
+      flex: 1 1 50%;
+      max-width: 600px;
+    }
+
+    .hero-text h2 {
+      font-size: 48px;
+      color: #1f2937;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      color: #4b5563;
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background-color: #22c55e;
+      color: white;
+      padding: 14px 28px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #16a34a;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    section.features {
+      padding: 60px 40px;
+      background-color: #ffffff;
+      text-align: center;
+    }
+
+    .features h3 {
+      font-size: 36px;
+      margin-bottom: 40px;
+      color: #1f2937;
+    }
+
+    .features-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .feature {
+      background-color: #f9fafb;
+      padding: 30px;
+      border-radius: 10px;
+      width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .feature h4 {
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .feature p {
+      color: #475569;
+      font-size: 15px;
+    }
+
+    footer {
+      background-color: #1f2937;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-bottom: 30px;
+      }
+
+      .features-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>SmartBiz</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Empower Your Business Growth</h2>
+      <p>We offer innovative, tailored solutions for startups and enterprises to thrive in the digital age. Let's build something amazing together.</p>
+      <button class="btn">Get Started</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://img.freepik.com/free-vector/business-growth-concept_23-2148792512.jpg" alt="Business Growth">
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h3>Our Core Services</h3>
+    <div class="features-grid">
+      <div class="feature">
+        <h4>Web Development</h4>
+        <p>Modern, responsive websites that reflect your brand identity and work on every device.</p>
+      </div>
+      <div class="feature">
+        <h4>Digital Marketing</h4>
+        <p>Boost your presence and engagement through SEO, social media, and paid campaigns.</p>
+      </div>
+      <div class="feature">
+        <h4>Consulting</h4>
+        <p>Strategic guidance for startups and businesses to scale effectively and smartly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 SmartBiz. All rights reserved.
+  </footer>
+
+</body>
+</html>

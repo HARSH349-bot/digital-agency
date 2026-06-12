@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ProTrainer - Training & Coaching</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0a0a23;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+      url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+      height: 500px;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      max-width: 700px;
+      padding: 20px;
+      border-radius: 10px;
+      background-color: rgba(0,0,0,0.5);
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 30px;
+    }
+
+    .section h3 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h4 {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .cta button {
+      padding: 15px 30px;
+      background-color: #ff5722;
+      border: none;
+      color: white;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #0a0a23;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ProTrainer</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Programs</a>
+      <a href="#">Trainers</a>
+      <a href="#">Join</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Level Up Your Body & Mind with Our Expert Training Programs</h2>
+  </section>
+
+  <section class="section">
+    <h3>Popular Programs</h3>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1598977081566-17b5ebdb9bd2?auto=format&fit=crop&w=800&q=60" alt="Yoga">
+        <div class="card-content">
+          <h4>Morning Yoga</h4>
+          <p>Refresh your mornings with peaceful yoga sessions designed for flexibility and relaxation.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1615873968403-d93c1e04fa26?auto=format&fit=crop&w=800&q=60" alt="Weight Training">
+        <div class="card-content">
+          <h4>Weight Training</h4>
+          <p>Build strength with our advanced and guided weight training programs for all levels.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594737625785-c94e1a6cba9b?auto=format&fit=crop&w=800&q=60" alt="Cardio">
+        <div class="card-content">
+          <h4>Cardio Blast</h4>
+          <p>High-energy cardio workouts to boost your stamina, burn fat, and keep your heart healthy.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta">
+      <button>Join Our Programs</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 ProTrainer. Designed to inspire. All rights reserved.
+  </footer>
+
+</body>
+</html>

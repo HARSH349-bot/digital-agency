@@ -1,0 +1,15 @@
+{
+    "python-envs.pythonProjects": [],
+    "editor.quickSuggestions": {
+        "other": "inline",
+        "comments": "inline",
+        "strings": "inline"
+    },
+    "emmet.useInlineCompletions": true,
+    "editor.parameterHints.enabled": true,
+    "python.languageServer": "Pylance",
+    "editor.inlineSuggest.edits.showCollapsed": true,
+    "python.analysis.typeCheckingMode": "standard",
+    "python.analysis.autoImportCompletions": true,
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

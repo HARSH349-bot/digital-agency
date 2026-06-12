@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Becca Beauty Salon</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+      background-color: #EDBF67;
+    }
+
+    header {
+      background-color: black;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-box {
+      width: 40px;
+      height: 40px;
+      background: black;
+      margin-right: 10px;
+      position: relative;
+    }
+
+    .logo-outline {
+      width: 20px;
+      height: 20px;
+      border: 4px solid #DB9B20;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+    }
+
+    .logo-text {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .logo-text span:first-child {
+      color: #DB9B20;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    nav a.active {
+      color: #DB9B20;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .text-content {
+      max-width: 600px;
+    }
+
+    .text-content h1 {
+      font-size: 48px;
+      color: black;
+      margin-bottom: 20px;
+    }
+
+    .text-content p {
+      font-size: 18px;
+      color: white;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      background-color: #DB9B20;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .image-content img {
+      max-width: 400px;
+      border-radius: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .image-content img {
+        margin-top: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-box">
+        <div class="logo-outline"></div>
+      </div>
+      <div class="logo-text">
+        <span>BECCA</span> BEAUTY SALON
+      </div>
+    </div>
+    <nav>
+      <a href="#" class="active">HOME</a>
+      <a href="#">ABOUT</a>
+      <a href="#">BLOGS</a>
+      <a href="#">FAQs</a>
+      <a href="#">GALLERY</a>
+      <a href="#">CONTACTS</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="text-content">
+      <h1>YOUR GLAM FANTASY STARTS HERE</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <button class="btn">MAKE APPOINTMENT</button>
+    </div>
+    <div class="image-content">
+      <img src="https://img.freepik.com/free-vector/beauty-saloon-poster-template_23-2148980512.jpg?t=st=1727754330~exp=1727757930~hmac=4d16955a0b426684acaa79bf2e5b6b072e8f0b92007fb25cf6541d4fde2cc6ab" alt="Salon Poster">
+    </div>
+  </div>
+
+</body>
+</html>

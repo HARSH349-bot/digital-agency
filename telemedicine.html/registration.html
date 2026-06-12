@@ -1,0 +1,184 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telemedicine Platform</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .step {
+      display: none;
+    }
+
+    .step.active {
+      display: block;
+    }
+
+    .btn {
+      background: #007bff;
+      padding: 10px 18px;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      cursor: pointer;
+      margin-top: 15px;
+      display: inline-block;
+    }
+
+    .btn-secondary {
+      background: #28a745;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    .otp-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Telemedicine Platform</h2>
+
+    <!-- STEP 1: REGISTRATION -->
+    <div class="step active" id="step1">
+      <h3>Patient Registration</h3>
+
+      <form id="registrationForm">
+
+        <label>Full Name:</label>
+        <input type="text" id="name" required>
+
+        <label>Aadhaar ID:</label>
+        <input type="text" id="aadhaarId" required>
+
+        <label>Phone Number:</label>
+        <div class="otp-row">
+          <input type="text" id="phone" maxlength="15" placeholder="Enter mobile number" required>
+          <button type="button" class="btn-secondary btn" id="sendOtpBtn">Send OTP</button>
+        </div>
+
+        <!-- Hidden OTP Field -->
+        <div id="otpBox" style="display:none;">
+          <label>Enter OTP:</label>
+          <input type="text" id="otpInput" maxlength="6" placeholder="Enter OTP">
+        </div>
+
+        <button type="submit" class="btn">Next</button>
+      </form>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step" id="step2">
+      <h3>Symptom Checker</h3>
+      <textarea id="symptoms" placeholder="Describe symptoms..."></textarea>
+      <button class="btn" onclick="nextStep(3)">Next</button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step" id="step3">
+      <h3>AI Analysis</h3>
+      <p>Analyzing your symptoms...</p>
+      <button class="btn" onclick="nextStep(4)">Next</button>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="step" id="step4">
+      <h3>Doctor Consultation</h3>
+      <p>Connecting to doctor...</p>
+      <button class="btn" onclick="nextStep(5)">Next</button>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="step" id="step5">
+      <h3>Prescription</h3>
+      <p>Your prescription will appear here.</p>
+    </div>
+  </div>
+
+
+  <script>
+    let generatedOTP = null;
+
+    // Move to next step
+    function nextStep(step) {
+      document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+      document.getElementById("step" + step).classList.add('active');
+    }
+
+    // SEND OTP BUTTON
+    document.getElementById("sendOtpBtn").addEventListener("click", function () {
+      const phone = document.getElementById("phone").value.trim();
+
+      if (phone.length < 10) {
+        alert("Please enter a valid phone number.");
+        return;
+      }
+
+      // Generate 6-digit OTP
+      generatedOTP = Math.floor(100000 + Math.random() * 900000);
+
+      alert("OTP sent: " + generatedOTP + " (Simulated SMS)");
+
+      // Show OTP field
+      document.getElementById("otpBox").style.display = "block";
+    });
+
+    // FORM SUBMIT VALIDATION + OTP VERIFY
+    document.getElementById("registrationForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const userOTP = document.getElementById("otpInput").value.trim();
+
+      if (!generatedOTP) {
+        alert("Please click 'Send OTP' first.");
+        return;
+      }
+
+      if (userOTP != generatedOTP) {
+        alert("Incorrect OTP. Try again.");
+        return;
+      }
+
+      alert("OTP Verified. Registration Successful.");
+
+      nextStep(2);
+    });
+  </script>
+
+</body>
+
+</html>

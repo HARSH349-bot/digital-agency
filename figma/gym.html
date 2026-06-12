@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gym UI - FitZone</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      background-color: #101820;
+      padding: 20px 40px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('https://images.unsplash.com/photo-1554288244-268e3f5d410d') no-repeat center center/cover;
+      height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      max-width: 800px;
+    }
+
+    .cta {
+      margin-top: 20px;
+      font-size: 20px;
+      background-color: #ff5722;
+      border: none;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 60px 40px;
+      background-color: white;
+    }
+
+    .feature-card {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .feature-card p {
+      color: #666;
+    }
+
+    footer {
+      background-color: #101820;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FitZone Gym</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Programs</a>
+      <a href="#">Trainers</a>
+      <a href="#">Join Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Build Strength, Burn Fat, Get Fit</h2>
+      <button class="cta">Join Now</button>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <h3>Modern Equipment</h3>
+      <p>State-of-the-art fitness machines and free weights for all workout styles.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Expert Trainers</h3>
+      <p>Certified professionals to help you reach your goals effectively and safely.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Flexible Plans</h3>
+      <p>Daily, weekly, and monthly plans tailored for your fitness journey.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 FitZone Gym. Designed like Figma UI, coded with ❤️
+  </footer>
+
+</body>
+</html>

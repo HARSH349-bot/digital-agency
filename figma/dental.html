@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BrightSmile Dental</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fb;
+      color: #333;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+    }
+
+    .hero {
+      background-color: #caf0f8;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1 1 400px;
+      padding: 20px;
+    }
+
+    .hero-text h2 {
+      font-size: 40px;
+      color: #023e8a;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero-text button {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero-image {
+      flex: 1 1 300px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 10px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      padding: 60px 40px;
+      background-color: #ffffff;
+    }
+
+    .feature-card {
+      background-color: #e0f7fa;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    .feature-card h3 {
+      color: #0077b6;
+      margin-bottom: 15px;
+    }
+
+    .feature-card p {
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0077b6;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text, .hero-image {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>BrightSmile Dental</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Your Smile, Our Priority</h2>
+      <p>We offer professional dental care with a gentle touch. Book your appointment today and keep your smile healthy and bright.</p>
+      <button>Book Appointment</button>
+    </div>
+    <div class="hero-image">
+      <img src="https://img.freepik.com/free-photo/dentist-treating-patient-clinic_23-2149342251.jpg" alt="Dentist Image">
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <h3>Teeth Cleaning</h3>
+      <p>Comprehensive oral cleaning to maintain hygiene and prevent decay.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Cosmetic Dentistry</h3>
+      <p>Enhance your smile with our whitening and smile makeover services.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Emergency Care</h3>
+      <p>Prompt dental care for pain, injury, or sudden discomfort.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 BrightSmile Dental. All rights reserved.
+  </footer>
+
+</body>
+</html>
